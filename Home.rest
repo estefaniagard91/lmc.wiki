@@ -1,0 +1,5 @@
+Welcome to the lmc wiki!
+
+En esta pagina encontraran todos los comandos que se necesitan para correr muestras Illumina en QIIME.
+Desde ensamblarlas con el pear hasta sacar diversidad alfa, beta, asi como la visualizacion de los datos y los analisis estadísticos.
+******Aun no estan subidos todos los comandos.******
